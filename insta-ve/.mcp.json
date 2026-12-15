@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autoclip": {
+      "command": "uvx",
+      "args": ["autoclip-mcp"]
+    }
+  }
+}

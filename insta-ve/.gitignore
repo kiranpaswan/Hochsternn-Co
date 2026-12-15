@@ -1,0 +1,12 @@
+# Media is large — keep it out of git
+footage/*
+clips/*
+exports/*
+!*/.gitkeep
+*.mp4
+*.mov
+*.wav
+*.m4a
+node_modules/
+.venv/
+__pycache__/
