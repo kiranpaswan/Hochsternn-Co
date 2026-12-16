@@ -11,6 +11,8 @@ Instagram video-editing studio. Long footage in, ready-to-post Reels, carousels 
 | Director | lemomo-ai/lemo-opuscar | `lemo-opuscar` (fetches the 99-style library to `~/lemo-opuscar` on first use) |
 | Clipper | zhouxiaoka/autoclip | `autoclip`, `template-cloner`, `product-board` (+ `autoclip` MCP server in `.mcp.json`) |
 | Video tech | kajisho5/ffmpeg-skill | `ffmpeg-skill` (41 local FFmpeg tools in `scripts/`) |
+| Remotion | remotion-dev/skills (downloaded by sync script, not committed) | `remotion-best-practices`, `remotion-create`, `remotion-render`, `remotion-captions`, `remotion-elements`, … (13) |
+| Cartoon reels | this repo | `toon-reel` (canvas toon reel + Hindi TTS, template in `projects/sheru-diamond-helicopter/`) |
 | Social lead | Jakeschincariol/instagram-agent-skill | `ig-reel`, `ig-caption`, `ig-carousel`, `ig-story`, `ig-viral`, `ig-plan`, `ig-profile`, `ig-audit`, `ig-comment`, `ig-reply`, `ig-dm`, `ig-repurpose`, `ig-human` |
 
 ## Folders

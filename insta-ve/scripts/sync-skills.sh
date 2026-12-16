@@ -12,6 +12,7 @@ trap 'rm -rf "$WORK"' EXIT
 LATEST=false
 [ "${1:-}" = "--latest" ] && LATEST=true
 
+# Remotion skills carry no licence file, so they are downloaded here but git-ignored (see ../.gitignore).
 # name | repo | skill folders (space separated, relative to repo root; "ROOT" = repo-root skill)
 SOURCES=(
   "hyperframes|heygen-com/hyperframes|skills/hyperframes skills/hyperframes-cli skills/hyperframes-registry skills/media-use skills/reverse-any-video skills/remotion-to-hyperframes skills/slideshow skills/style-sampling skills/figma"
@@ -19,6 +20,7 @@ SOURCES=(
   "lemo-opuscar|lemomo-ai/lemo-opuscar|plugin/skills/lemo-opuscar"
   "autoclip|zhouxiaoka/autoclip|skills/autoclip skills/template-cloner skills/product-board"
   "ffmpeg-skill|kajisho5/ffmpeg-skill|ROOT"
+  "remotion|remotion-dev/skills|skills/remotion-best-practices skills/remotion-captions skills/remotion-create skills/remotion-docs skills/remotion-elements skills/remotion-interactivity skills/remotion-maps skills/remotion-markup skills/remotion-multimedia skills/remotion-render skills/remotion-studio skills/remotion-upgrade skills/remotion-license"
   "instagram-agent|Jakeschincariol/instagram-agent-skill|skills/ig-audit skills/ig-caption skills/ig-carousel skills/ig-comment skills/ig-dm skills/ig-human skills/ig-plan skills/ig-profile skills/ig-reel skills/ig-reply skills/ig-repurpose skills/ig-story skills/ig-viral"
 )
 

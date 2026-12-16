@@ -10,3 +10,6 @@ exports/*
 node_modules/
 .venv/
 __pycache__/
+
+# Downloaded by scripts/sync-skills.sh, not redistributed (no upstream licence)
+.claude/skills/remotion-*/
