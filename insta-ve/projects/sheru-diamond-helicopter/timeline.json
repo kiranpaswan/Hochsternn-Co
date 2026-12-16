@@ -1,0 +1,138 @@
+{
+ "fps": 30,
+ "duration": 20,
+ "lines": [
+  {
+   "who": "owl",
+   "file": "v_0_owl.wav",
+   "start": 0.15,
+   "dur": 1.74,
+   "text": "Diamond helicopter, sau crore!"
+  },
+  {
+   "who": "hathi",
+   "file": "v_1_hathi.wav",
+   "start": 2.05,
+   "dur": 1.89,
+   "text": "Pachaas hazaar crore meri boli!"
+  },
+  {
+   "who": "hathi",
+   "file": "v_2_hathi.wav",
+   "start": 4.6,
+   "dur": 2.21,
+   "text": "Sheru, teri itni aukaat nahi, ghar ja!"
+  },
+  {
+   "who": "sheru",
+   "file": "v_3_sheru.wav",
+   "start": 10.15,
+   "dur": 4.1,
+   "text": "Million, billion, trillion, ghop-ghop dollar, aloo ka pakora! Rasode mein kaun tha?"
+  },
+  {
+   "who": "hathi",
+   "file": "v_4_hathi.wav",
+   "start": 14.7,
+   "dur": 0.87,
+   "text": "Main haar gaya!"
+  },
+  {
+   "who": "sheru",
+   "file": "v_5_sheru.wav",
+   "start": 16.55,
+   "dur": 1.27,
+   "text": "Helicopter mera!"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "gavel",
+   "t": 0.1
+  },
+  {
+   "name": "gavel",
+   "t": 1.6
+  },
+  {
+   "name": "whoosh",
+   "t": 1.8
+  },
+  {
+   "name": "ching",
+   "t": 2.2,
+   "gain": 0.6
+  },
+  {
+   "name": "gasp",
+   "t": 6.2,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "t": 7.2,
+   "gain": 1.2
+  },
+  {
+   "name": "growl",
+   "t": 7.9
+  },
+  {
+   "name": "roar",
+   "t": 9.85,
+   "gain": 1.1
+  },
+  {
+   "name": "whoosh",
+   "t": 14.15
+  },
+  {
+   "name": "gavel",
+   "t": 14.3,
+   "gain": 1.2
+  },
+  {
+   "name": "stamp",
+   "t": 14.32
+  },
+  {
+   "name": "gasp",
+   "t": 14.45,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh",
+   "t": 15.7
+  },
+  {
+   "name": "sting",
+   "t": 16.5,
+   "gain": 0.8
+  },
+  {
+   "name": "ching",
+   "t": 18.8
+  },
+  {
+   "name": "ching",
+   "t": 10.15
+  },
+  {
+   "name": "ching",
+   "t": 10.55
+  },
+  {
+   "name": "ching",
+   "t": 10.95
+  },
+  {
+   "name": "ching",
+   "t": 11.4
+  },
+  {
+   "name": "ching",
+   "t": 12.15
+  }
+ ],
+ "rotor_start": 15.8
+}
